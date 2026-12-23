@@ -1,5 +1,7 @@
 # 人生目標
 
+> **已經搬到 [desk-widgets](https://github.com/yfl25565/desk-widgets/tree/main/cinnamon/life-goal)**，和其他組件、其他桌面的版本放在一起。這個 repo 不再更新。
+
 固定在 Cinnamon 桌面上的深色心智圖，把人生目標依輕重分級排好。
 
 ![截圖](docs/screenshot.png)
